@@ -1,0 +1,3 @@
+Sau bài lab ta nhận thấy rằng các yếu tố trưc tiếp ảnh hưởng đến RAGGraph là việc extract info, việc ta quyết định xem có những relation nào là vô cùng quan trọng. Đặc biệt
+là bản chất của RAG Graph là chỉ lên dùng cho tài liệu nội bộ, có tên riêng, chứ thông thường thì rất nhiều và thay đổi liên tục lên không phù hợp. Cần chú ý đến việc prompt 
+sao cho hợp lý.
