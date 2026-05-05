@@ -1,0 +1,437 @@
+[
+  {
+    "subject": "OpenAI",
+    "predicate": "FOUNDED_BY",
+    "object": "Sam Altman"
+  },
+  {
+    "subject": "OpenAI",
+    "predicate": "FOUNDED_BY",
+    "object": "Elon Musk"
+  },
+  {
+    "subject": "OpenAI",
+    "predicate": "FOUNDED_BY",
+    "object": "Greg Brockman"
+  },
+  {
+    "subject": "OpenAI",
+    "predicate": "FOUNDED_BY",
+    "object": "Ilya Sutskever"
+  },
+  {
+    "subject": "OpenAI",
+    "predicate": "FOUNDED_BY",
+    "object": "Wojciech Zaremba"
+  },
+  {
+    "subject": "OpenAI",
+    "predicate": "FOUNDED_IN",
+    "object": "2015"
+  },
+  {
+    "subject": "OpenAI",
+    "predicate": "LOCATED_IN",
+    "object": "San Francisco"
+  },
+  {
+    "subject": "OpenAI",
+    "predicate": "CREATED",
+    "object": "GPT-4"
+  },
+  {
+    "subject": "OpenAI",
+    "predicate": "CREATED",
+    "object": "ChatGPT"
+  },
+  {
+    "subject": "OpenAI",
+    "predicate": "CREATED",
+    "object": "DALL-E"
+  },
+  {
+    "subject": "Sam Altman",
+    "predicate": "SERVES_AS",
+    "object": "CEO"
+  },
+  {
+    "subject": "OpenAI",
+    "predicate": "RECEIVED_INVESTMENT_FROM",
+    "object": "Microsoft"
+  },
+  {
+    "subject": "Google",
+    "predicate": "FOUNDED_BY",
+    "object": "Larry Page"
+  },
+  {
+    "subject": "Google",
+    "predicate": "FOUNDED_BY",
+    "object": "Sergey Brin"
+  },
+  {
+    "subject": "Google",
+    "predicate": "FOUNDED_IN",
+    "object": "1998"
+  },
+  {
+    "subject": "Google",
+    "predicate": "LOCATED_IN",
+    "object": "Mountain View"
+  },
+  {
+    "subject": "Mountain View",
+    "predicate": "LOCATED_IN",
+    "object": "California"
+  },
+  {
+    "subject": "Sundar Pichai",
+    "predicate": "IS_CEO_OF",
+    "object": "Google"
+  },
+  {
+    "subject": "Google",
+    "predicate": "DEVELOPED",
+    "object": "TensorFlow"
+  },
+  {
+    "subject": "Google",
+    "predicate": "DEVELOPED",
+    "object": "Google Search"
+  },
+  {
+    "subject": "Google",
+    "predicate": "DEVELOPED",
+    "object": "Gmail"
+  },
+  {
+    "subject": "Google",
+    "predicate": "DEVELOPED",
+    "object": "Google Maps"
+  },
+  {
+    "subject": "Google",
+    "predicate": "PARENT_COMPANY",
+    "object": "Alphabet"
+  },
+  {
+    "subject": "Alphabet",
+    "predicate": "CREATED_IN",
+    "object": "2015"
+  },
+  {
+    "subject": "Microsoft",
+    "predicate": "FOUNDED_BY",
+    "object": "Bill Gates"
+  },
+  {
+    "subject": "Microsoft",
+    "predicate": "FOUNDED_BY",
+    "object": "Paul Allen"
+  },
+  {
+    "subject": "Microsoft",
+    "predicate": "FOUNDED_IN",
+    "object": "1975"
+  },
+  {
+    "subject": "Satya Nadella",
+    "predicate": "BECAME_CEO_OF",
+    "object": "Microsoft"
+  },
+  {
+    "subject": "Microsoft",
+    "predicate": "ACQUIRED",
+    "object": "LinkedIn"
+  },
+  {
+    "subject": "Microsoft",
+    "predicate": "ACQUIRED_IN",
+    "object": "2016"
+  },
+  {
+    "subject": "Microsoft",
+    "predicate": "INVESTED_IN",
+    "object": "OpenAI"
+  },
+  {
+    "subject": "Microsoft",
+    "predicate": "INVESTMENT_AMOUNT",
+    "object": "$10 billion"
+  },
+  {
+    "subject": "Microsoft",
+    "predicate": "DEVELOPED",
+    "object": "Azure cloud platform"
+  },
+  {
+    "subject": "Microsoft",
+    "predicate": "DEVELOPED",
+    "object": "GitHub Copilot"
+  },
+  {
+    "subject": "Microsoft",
+    "predicate": "LOCATED_IN",
+    "object": "Redmond, Washington"
+  },
+  {
+    "subject": "Apple",
+    "predicate": "FOUNDED_BY",
+    "object": "Steve Jobs"
+  },
+  {
+    "subject": "Apple",
+    "predicate": "FOUNDED_BY",
+    "object": "Steve Wozniak"
+  },
+  {
+    "subject": "Apple",
+    "predicate": "FOUNDED_BY",
+    "object": "Ronald Wayne"
+  },
+  {
+    "subject": "Apple",
+    "predicate": "FOUNDED_IN",
+    "object": "1976"
+  },
+  {
+    "subject": "Tim Cook",
+    "predicate": "HAS_POSITION",
+    "object": "CEO"
+  },
+  {
+    "subject": "Apple",
+    "predicate": "LOCATED_IN",
+    "object": "Cupertino, California"
+  },
+  {
+    "subject": "Apple",
+    "predicate": "DEVELOPED",
+    "object": "iPhone"
+  },
+  {
+    "subject": "Apple",
+    "predicate": "DEVELOPED",
+    "object": "iPad"
+  },
+  {
+    "subject": "Apple",
+    "predicate": "DEVELOPED",
+    "object": "MacBook"
+  },
+  {
+    "subject": "Apple",
+    "predicate": "DEVELOPED",
+    "object": "iOS operating system"
+  },
+  {
+    "subject": "Apple's M-series chips",
+    "predicate": "DESIGNED_IN_HOUSE",
+    "object": "Apple"
+  },
+  {
+    "subject": "Apple's M-series chips",
+    "predicate": "MANUFACTURED_BY",
+    "object": "TSMC"
+  },
+  {
+    "subject": "Meta",
+    "predicate": "FOUNDED_BY",
+    "object": "Mark Zuckerberg"
+  },
+  {
+    "subject": "Meta",
+    "predicate": "FOUNDED_IN",
+    "object": "2004"
+  },
+  {
+    "subject": "Meta",
+    "predicate": "REBRANDED_TO",
+    "object": "Meta"
+  },
+  {
+    "subject": "Meta",
+    "predicate": "OWNS",
+    "object": "Instagram"
+  },
+  {
+    "subject": "Meta",
+    "predicate": "OWNS",
+    "object": "WhatsApp"
+  },
+  {
+    "subject": "Meta",
+    "predicate": "OWNS",
+    "object": "Oculus VR"
+  },
+  {
+    "subject": "Meta",
+    "predicate": "LOCATED_IN",
+    "object": "Menlo Park, California"
+  },
+  {
+    "subject": "Meta",
+    "predicate": "DEVELOPED",
+    "object": "LLaMA"
+  },
+  {
+    "subject": "Meta",
+    "predicate": "DEVELOPED",
+    "object": "PyTorch"
+  },
+  {
+    "subject": "Mark Zuckerberg",
+    "predicate": "FOUNDED",
+    "object": "Meta"
+  },
+  {
+    "subject": "Mark Zuckerberg",
+    "predicate": "IS_CEO_OF",
+    "object": "Meta"
+  },
+  {
+    "subject": "Amazon",
+    "predicate": "FOUNDED_BY",
+    "object": "Jeff Bezos"
+  },
+  {
+    "subject": "Amazon",
+    "predicate": "FOUNDED_IN",
+    "object": "1994"
+  },
+  {
+    "subject": "Amazon",
+    "predicate": "LOCATED_IN",
+    "object": "Seattle, Washington"
+  },
+  {
+    "subject": "Andy Jassy",
+    "predicate": "BECAME_CEO_OF",
+    "object": "Amazon"
+  },
+  {
+    "subject": "Amazon Web Services (AWS)",
+    "predicate": "LAUNCHED_IN",
+    "object": "2006"
+  },
+  {
+    "subject": "Amazon",
+    "predicate": "ACQUIRED",
+    "object": "Whole Foods Market"
+  },
+  {
+    "subject": "Amazon",
+    "predicate": "ACQUIRED",
+    "object": "MGM Studios"
+  },
+  {
+    "subject": "NVIDIA",
+    "predicate": "FOUNDED_BY",
+    "object": "Jensen Huang"
+  },
+  {
+    "subject": "NVIDIA",
+    "predicate": "FOUNDED_BY",
+    "object": "Chris Malachowsky"
+  },
+  {
+    "subject": "NVIDIA",
+    "predicate": "FOUNDED_BY",
+    "object": "Curtis Priem"
+  },
+  {
+    "subject": "NVIDIA",
+    "predicate": "FOUNDED",
+    "object": "1993"
+  },
+  {
+    "subject": "Jensen Huang",
+    "predicate": "IS_CEO_OF",
+    "object": "NVIDIA"
+  },
+  {
+    "subject": "NVIDIA",
+    "predicate": "DEVELOPED",
+    "object": "CUDA"
+  },
+  {
+    "subject": "NVIDIA",
+    "predicate": "DEVELOPED",
+    "object": "A100"
+  },
+  {
+    "subject": "NVIDIA",
+    "predicate": "DEVELOPED",
+    "object": "H100"
+  },
+  {
+    "subject": "NVIDIA",
+    "predicate": "LOCATED_IN",
+    "object": "Santa Clara"
+  },
+  {
+    "subject": "NVIDIA",
+    "predicate": "LOCATED_IN",
+    "object": "California"
+  },
+  {
+    "subject": "NVIDIA",
+    "predicate": "ACQUIRED",
+    "object": "Mellanox Technologies"
+  },
+  {
+    "subject": "Mellanox Technologies",
+    "predicate": "ACQUIRED_BY",
+    "object": "NVIDIA"
+  },
+  {
+    "subject": "Tesla",
+    "predicate": "FOUNDED_BY",
+    "object": "Martin Eberhard"
+  },
+  {
+    "subject": "Tesla",
+    "predicate": "FOUNDED_BY",
+    "object": "Marc Tarpenning"
+  },
+  {
+    "subject": "Elon Musk",
+    "predicate": "JOINED",
+    "object": "Tesla"
+  },
+  {
+    "subject": "Tesla",
+    "predicate": "LOCATED_IN",
+    "object": "Austin, Texas"
+  },
+  {
+    "subject": "Tesla",
+    "predicate": "PRODUCES",
+    "object": "Model S"
+  },
+  {
+    "subject": "Tesla",
+    "predicate": "PRODUCES",
+    "object": "Model 3"
+  },
+  {
+    "subject": "Tesla",
+    "predicate": "PRODUCES",
+    "object": "Model X"
+  },
+  {
+    "subject": "Tesla",
+    "predicate": "PRODUCES",
+    "object": "Model Y"
+  },
+  {
+    "subject": "Tesla",
+    "predicate": "DEVELOPED",
+    "object": "Autopilot"
+  },
+  {
+    "subject": "Tesla",
+    "predicate": "DEVELOPED",
+    "object": "Full Self-Driving"
+  }
+]
